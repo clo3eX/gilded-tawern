@@ -1,0 +1,37 @@
+{
+  "format_version": "1.8.0",
+  "animations": {
+    "animation.keg.idle": {
+      "loop": true,
+      "animation_length": 1.0,
+      "bones": {
+        "barrel": { "scale": { "0.0": { "vector": [1, 1, 1] } } }
+      }
+    },
+    "animation.keg.brew": {
+      "loop": true,
+      "animation_length": 1.2,
+      "bones": {
+        "barrel": {
+          "scale": {
+            "0.0": { "vector": [1.0, 1.0, 1.0] },
+            "0.6": { "vector": [1.03, 0.98, 1.03] },
+            "1.2": { "vector": [1.0, 1.0, 1.0] }
+          }
+        }
+      }
+    },
+    "animation.keg.pour": {
+      "animation_length": 0.45,
+      "bones": {
+        "tap": {
+          "rotation": {
+            "0.0": { "vector": [0, 0, 0] },
+            "0.2": { "vector": [-25, 0, 0] },
+            "0.45": { "vector": [0, 0, 0] }
+          }
+        }
+      }
+    }
+  }
+}

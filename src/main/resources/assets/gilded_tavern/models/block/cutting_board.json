@@ -1,0 +1,33 @@
+{
+  "parent": "minecraft:block/block",
+  "textures": {
+    "top": "gilded_tavern:block/cutting_board_top",
+    "side": "gilded_tavern:block/cutting_board_side",
+    "particle": "gilded_tavern:block/cutting_board_top"
+  },
+  "elements": [
+    {
+      "from": [2, 0, 2],
+      "to": [15, 1, 14],
+      "faces": {
+        "up": { "texture": "#top" },
+        "down": { "texture": "#side", "cullface": "down" },
+        "north": { "texture": "#side" },
+        "south": { "texture": "#side" },
+        "east": { "texture": "#side" },
+        "west": { "texture": "#side" }
+      }
+    },
+    {
+      "from": [1, 0, 6],
+      "to": [2, 1, 10],
+      "faces": {
+        "up": { "texture": "#side" },
+        "down": { "texture": "#side", "cullface": "down" },
+        "north": { "texture": "#side" },
+        "south": { "texture": "#side" },
+        "west": { "texture": "#side" }
+      }
+    }
+  ]
+}

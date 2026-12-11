@@ -1,0 +1,8 @@
+{
+  "variants": {
+    "facing=north": { "model": "gilded_tavern:block/cutting_board" },
+    "facing=east": { "model": "gilded_tavern:block/cutting_board", "y": 90 },
+    "facing=south": { "model": "gilded_tavern:block/cutting_board", "y": 180 },
+    "facing=west": { "model": "gilded_tavern:block/cutting_board", "y": 270 }
+  }
+}

@@ -1,0 +1,154 @@
+plugins {
+    id 'java-library'
+    id 'eclipse'
+    id 'idea'
+    id 'maven-publish'
+    id 'net.neoforged.moddev' version '2.0.91'
+}
+
+version = mod_version
+group = mod_group_id
+
+repositories {
+    mavenLocal()
+    maven {
+        url = 'https://cursemaven.com'
+        content {
+            includeGroup 'curse.maven'
+        }
+    }
+    maven {
+        url = 'https://maven.blamejared.com/'
+    }
+    maven {
+        url = 'https://maven.terraformersmc.com/releases/'
+    }
+}
+
+base {
+    archivesName = mod_id
+}
+
+java.toolchain.languageVersion = JavaLanguageVersion.of(21)
+
+configurations {
+    chaoslibUniversal
+}
+
+neoForge {
+    version = neo_version
+
+    parchment {
+        minecraftVersion = parchment_minecraft_version
+        mappingsVersion = parchment_mappings_version
+    }
+
+    runs {
+        configureEach {
+            systemProperty 'forge.logging.markers', 'REGISTRIES'
+            logLevel = org.slf4j.event.Level.DEBUG
+        }
+
+        client {
+            client()
+        }
+
+        server {
+            server()
+            programArgument '--nogui'
+        }
+
+        gameTestServer {
+            type = 'gameTestServer'
+            systemProperty 'neoforge.enabledGameTestNamespaces', mod_id
+        }
+    }
+
+    mods {
+        "${mod_id}" {
+            sourceSet(sourceSets.main)
+        }
+    }
+}
+
+sourceSets.main.resources { srcDir 'src/generated/resources' }
+
+def chaoslibNeoForgeApiJar = layout.buildDirectory.file('chaoslib/chaoslib-neoforge-api.jar')
+def chaoslibNeoForgeRuntimeJar = layout.buildDirectory.file('chaoslib/chaoslib-neoforge-runtime.jar')
+
+tasks.register('extractChaosLibNeoForgeApi', Copy) {
+    from {
+        zipTree(configurations.chaoslibUniversal.singleFile).matching {
+            include 'META-INF/chaosmerge/neoforge-view.jar'
+        }.files
+    }
+    into layout.buildDirectory.dir('chaoslib')
+    rename { 'chaoslib-neoforge-api.jar' }
+}
+
+tasks.register('assembleChaosLibNeoForgeJar', Zip) {
+    dependsOn tasks.named('extractChaosLibNeoForgeApi')
+    duplicatesStrategy = DuplicatesStrategy.EXCLUDE
+    destinationDirectory = layout.buildDirectory.dir('chaoslib')
+    archiveFileName = 'chaoslib-neoforge-runtime.jar'
+    from {
+        zipTree(chaoslibNeoForgeApiJar.get().asFile)
+    }
+    from({
+        zipTree(configurations.chaoslibUniversal.singleFile)
+    }) {
+        include 'META-INF/neoforge.mods.toml'
+        include 'META-INF/neoforge/mixins/**'
+        include 'dev/elifian/chaoslib/neoforge/**'
+        include 'assets/**'
+        include 'data/**'
+        include 'icon.png'
+        include 'pack.mcmeta'
+    }
+}
+
+tasks.matching {
+    it.name == 'compileJava' || it.name == 'processResources' || it.name.startsWith('prepare')
+}.configureEach {
+    dependsOn tasks.named('assembleChaosLibNeoForgeJar')
+}
+
+dependencies {
+    chaoslibUniversal 'curse.maven:chaosapi-1601428:8942655'
+    compileOnly files(chaoslibNeoForgeRuntimeJar)
+    runtimeOnly files(chaoslibNeoForgeRuntimeJar)
+
+    compileOnly 'mezz.jei:jei-1.21.1-neoforge-api:19.76.1.484'
+    compileOnly 'dev.emi:emi-neoforge:1.1.24+1.21.1:api'
+}
+
+tasks.named('processResources', ProcessResources).configure {
+    var replaceProperties = [
+            minecraft_version      : minecraft_version,
+            minecraft_version_range: minecraft_version_range,
+            neo_version            : neo_version,
+            neo_version_range      : neo_version_range,
+            loader_version_range   : loader_version_range,
+            mod_id                 : mod_id,
+            mod_name               : mod_name,
+            mod_license            : mod_license,
+            mod_version            : mod_version,
+            mod_authors            : mod_authors,
+            mod_description        : mod_description
+    ]
+    inputs.properties replaceProperties
+    filesMatching(['META-INF/neoforge.mods.toml', 'pack.mcmeta']) {
+        expand replaceProperties
+    }
+}
+
+tasks.withType(JavaCompile).configureEach {
+    options.encoding = 'UTF-8'
+}
+
+idea {
+    module {
+        downloadSources = true
+        downloadJavadoc = true
+    }
+}

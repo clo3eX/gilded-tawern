@@ -1,0 +1,11 @@
+{
+  "type": "gilded_tavern:keg_brewing",
+  "ingredients": [
+    { "item": "minecraft:dragon_breath" },
+    { "tag": "c:crops/wheat" },
+    { "item": "minecraft:sugar" }
+  ],
+  "result": { "id": "gilded_tavern:dragon_breath_ale", "count": 1 },
+  "brew_time": 480,
+  "servings": 4
+}

@@ -1,0 +1,6 @@
+{
+  "type": "gilded_tavern:cutting",
+  "ingredient": { "tag": "c:foods/raw_chicken" },
+  "result": { "id": "gilded_tavern:sliced_chicken", "count": 1 },
+  "chops": 4
+}

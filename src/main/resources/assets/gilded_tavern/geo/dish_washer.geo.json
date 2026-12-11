@@ -1,0 +1,27 @@
+{
+  "format_version": "1.12.0",
+  "minecraft:geometry": [
+    {
+      "description": {
+        "identifier": "geometry.dish_washer",
+        "texture_width": 64,
+        "texture_height": 64,
+        "visible_bounds_width": 2,
+        "visible_bounds_height": 2,
+        "visible_bounds_offset": [0, 0.5, 0]
+      },
+      "bones": [
+        { "name": "root", "pivot": [0, 0, 0] },
+        { "name": "basin", "parent": "root", "pivot": [0, 0, 0], "cubes": [
+          { "origin": [-8, 0, -8], "size": [16, 12, 16], "uv": [0, 0] }
+        ]},
+        { "name": "brush_left", "parent": "root", "pivot": [-4, 12, 0], "cubes": [
+          { "origin": [-6, 12, -2], "size": [4, 2, 4], "uv": [0, 28] }
+        ]},
+        { "name": "brush_right", "parent": "root", "pivot": [4, 12, 0], "cubes": [
+          { "origin": [2, 12, -2], "size": [4, 2, 4], "uv": [16, 28] }
+        ]}
+      ]
+    }
+  ]
+}

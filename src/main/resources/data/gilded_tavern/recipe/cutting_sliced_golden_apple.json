@@ -1,0 +1,6 @@
+{
+  "type": "gilded_tavern:cutting",
+  "ingredient": { "item": "minecraft:golden_apple" },
+  "result": { "id": "gilded_tavern:sliced_golden_apple", "count": 1 },
+  "chops": 4
+}

@@ -1,0 +1,12 @@
+{
+  "type": "gilded_tavern:stove_cooking",
+  "ingredient": {
+    "item": "gilded_tavern:sliced_salmon"
+  },
+  "result": {
+    "id": "gilded_tavern:seared_salmon_fillet",
+    "count": 1
+  },
+  "cook_time": 180,
+  "burn_time": 270
+}

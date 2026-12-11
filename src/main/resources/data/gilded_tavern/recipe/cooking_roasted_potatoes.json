@@ -1,0 +1,12 @@
+{
+  "type": "gilded_tavern:stove_cooking",
+  "ingredient": {
+    "item": "gilded_tavern:sliced_potato"
+  },
+  "result": {
+    "id": "gilded_tavern:roasted_potatoes",
+    "count": 1
+  },
+  "cook_time": 160,
+  "burn_time": 240
+}

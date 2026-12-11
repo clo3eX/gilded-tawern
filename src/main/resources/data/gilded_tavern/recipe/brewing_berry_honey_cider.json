@@ -1,0 +1,11 @@
+{
+  "type": "gilded_tavern:keg_brewing",
+  "ingredients": [
+    { "tag": "c:foods/berry" },
+    { "item": "minecraft:honey_bottle" },
+    { "item": "minecraft:apple" }
+  ],
+  "result": { "id": "gilded_tavern:berry_honey_cider", "count": 1 },
+  "brew_time": 340,
+  "servings": 4
+}

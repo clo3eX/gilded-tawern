@@ -1,0 +1,10 @@
+{
+  "values": [
+    "#minecraft:stairs",
+    "minecraft:oak_stairs",
+    "minecraft:spruce_stairs",
+    "minecraft:dark_oak_stairs",
+    "minecraft:oak_slab",
+    "minecraft:spruce_slab"
+  ]
+}

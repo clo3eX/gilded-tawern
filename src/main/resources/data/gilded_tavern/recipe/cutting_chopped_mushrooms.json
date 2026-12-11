@@ -1,0 +1,6 @@
+{
+  "type": "gilded_tavern:cutting",
+  "ingredient": { "tag": "c:mushrooms" },
+  "result": { "id": "gilded_tavern:chopped_mushrooms", "count": 1 },
+  "chops": 4
+}

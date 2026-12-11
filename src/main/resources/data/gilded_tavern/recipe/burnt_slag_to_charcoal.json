@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:smelting",
+  "category": "misc",
+  "cookingtime": 200,
+  "experience": 0.1,
+  "ingredient": {
+    "item": "gilded_tavern:burnt_slag"
+  },
+  "result": {
+    "id": "minecraft:charcoal"
+  }
+}

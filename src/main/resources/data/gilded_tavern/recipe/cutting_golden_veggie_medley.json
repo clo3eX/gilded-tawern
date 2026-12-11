@@ -1,0 +1,11 @@
+{
+  "type": "gilded_tavern:cutting",
+  "ingredient": {
+    "item": "minecraft:golden_carrot"
+  },
+  "result": {
+    "id": "gilded_tavern:golden_veggie_medley",
+    "count": 1
+  },
+  "chops": 4
+}

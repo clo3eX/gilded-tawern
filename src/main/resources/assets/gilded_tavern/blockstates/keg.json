@@ -1,0 +1,8 @@
+{
+  "variants": {
+    "facing=north": { "model": "gilded_tavern:block/keg" },
+    "facing=east": { "model": "gilded_tavern:block/keg", "y": 90 },
+    "facing=south": { "model": "gilded_tavern:block/keg", "y": 180 },
+    "facing=west": { "model": "gilded_tavern:block/keg", "y": 270 }
+  }
+}

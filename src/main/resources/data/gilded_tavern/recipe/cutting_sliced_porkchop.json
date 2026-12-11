@@ -1,0 +1,6 @@
+{
+  "type": "gilded_tavern:cutting",
+  "ingredient": { "tag": "c:foods/raw_pork" },
+  "result": { "id": "gilded_tavern:sliced_porkchop", "count": 1 },
+  "chops": 4
+}

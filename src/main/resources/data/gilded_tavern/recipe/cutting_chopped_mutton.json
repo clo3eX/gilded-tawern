@@ -1,0 +1,6 @@
+{
+  "type": "gilded_tavern:cutting",
+  "ingredient": { "tag": "c:foods/raw_mutton" },
+  "result": { "id": "gilded_tavern:chopped_mutton", "count": 1 },
+  "chops": 4
+}

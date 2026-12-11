@@ -1,0 +1,6 @@
+{
+  "type": "gilded_tavern:cutting",
+  "ingredient": { "tag": "c:foods/raw_beef" },
+  "result": { "id": "gilded_tavern:sliced_beef", "count": 1 },
+  "chops": 4
+}

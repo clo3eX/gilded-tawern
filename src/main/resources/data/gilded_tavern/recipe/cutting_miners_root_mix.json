@@ -1,0 +1,6 @@
+{
+  "type": "gilded_tavern:cutting",
+  "ingredient": { "tag": "c:crops/beetroot" },
+  "result": { "id": "gilded_tavern:miners_root_mix", "count": 1 },
+  "chops": 4
+}

@@ -1,0 +1,11 @@
+{
+  "type": "gilded_tavern:keg_brewing",
+  "ingredients": [
+    { "tag": "c:crops/wheat" },
+    { "tag": "c:crops/wheat" },
+    { "item": "minecraft:sugar" }
+  ],
+  "result": { "id": "gilded_tavern:amber_ale", "count": 1 },
+  "brew_time": 360,
+  "servings": 4
+}

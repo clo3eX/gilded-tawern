@@ -1,0 +1,12 @@
+{
+  "replace": false,
+  "values": [
+    "gilded_tavern:tavern_sign",
+    "gilded_tavern:dining_table",
+    "gilded_tavern:cutting_board",
+    "gilded_tavern:keg",
+    "gilded_tavern:dish_washer",
+    "gilded_tavern:tavern_threshold",
+    "gilded_tavern:menu_board"
+  ]
+}

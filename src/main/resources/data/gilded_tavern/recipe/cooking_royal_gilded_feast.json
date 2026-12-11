@@ -1,0 +1,12 @@
+{
+  "type": "gilded_tavern:stove_cooking",
+  "ingredient": {
+    "item": "gilded_tavern:golden_veggie_medley"
+  },
+  "result": {
+    "id": "gilded_tavern:royal_gilded_feast",
+    "count": 1
+  },
+  "cook_time": 260,
+  "burn_time": 390
+}

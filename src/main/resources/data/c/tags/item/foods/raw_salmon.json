@@ -1,0 +1,7 @@
+{
+  "replace": false,
+  "values": [
+    "minecraft:salmon",
+    { "id": "farmersdelight:salmon_slice", "required": false }
+  ]
+}

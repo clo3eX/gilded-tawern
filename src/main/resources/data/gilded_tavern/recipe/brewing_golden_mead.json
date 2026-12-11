@@ -1,0 +1,10 @@
+{
+  "type": "gilded_tavern:keg_brewing",
+  "ingredients": [
+    { "item": "minecraft:honey_bottle" },
+    { "tag": "c:crops/wheat" }
+  ],
+  "result": { "id": "gilded_tavern:golden_mead", "count": 1 },
+  "brew_time": 400,
+  "servings": 4
+}

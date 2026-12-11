@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "gilded_tavern:item/seared_salmon_fillet"
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "type": "gilded_tavern:cutting",
+  "ingredient": { "tag": "c:foods/raw_salmon" },
+  "result": { "id": "gilded_tavern:sliced_salmon", "count": 1 },
+  "chops": 4
+}
