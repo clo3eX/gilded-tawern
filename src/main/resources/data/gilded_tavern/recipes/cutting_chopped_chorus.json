@@ -1,0 +1,11 @@
+{
+  "type": "gilded_tavern:cutting",
+  "ingredient": {
+    "item": "minecraft:chorus_fruit"
+  },
+  "result": {
+    "item": "gilded_tavern:chopped_chorus",
+    "count": 1
+  },
+  "chops": 4
+}

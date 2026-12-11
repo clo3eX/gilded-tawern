@@ -1,0 +1,7 @@
+{
+  "type": "gilded_tavern:stove_cooking",
+  "ingredient": { "item": "gilded_tavern:blaze_steak_cut" },
+  "result": { "item": "gilded_tavern:blaze_seared_steak", "count": 1 },
+  "cook_time": 220,
+  "burn_time": 330
+}

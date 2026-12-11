@@ -1,0 +1,12 @@
+{
+  "type": "gilded_tavern:stove_cooking",
+  "ingredient": {
+    "item": "gilded_tavern:chopped_mutton"
+  },
+  "result": {
+    "item": "gilded_tavern:tavern_shepherds_pie",
+    "count": 1
+  },
+  "cook_time": 220,
+  "burn_time": 330
+}

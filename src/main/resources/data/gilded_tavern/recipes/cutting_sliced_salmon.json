@@ -1,0 +1,6 @@
+{
+  "type": "gilded_tavern:cutting",
+  "ingredient": { "tag": "forge:foods/raw_salmon" },
+  "result": { "item": "gilded_tavern:sliced_salmon", "count": 1 },
+  "chops": 4
+}

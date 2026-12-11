@@ -1,0 +1,11 @@
+{
+  "type": "gilded_tavern:keg_brewing",
+  "ingredients": [
+    { "item": "minecraft:nether_wart" },
+    { "tag": "forge:foods/berry" },
+    { "item": "minecraft:blaze_powder" }
+  ],
+  "result": { "item": "gilded_tavern:crimson_mulled_wine", "count": 1 },
+  "brew_time": 480,
+  "servings": 4
+}

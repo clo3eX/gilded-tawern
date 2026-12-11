@@ -1,0 +1,9 @@
+.gradle/
+build/
+run/
+run-data/
+.idea/
+*.iml
+out/
+logs/
+TESTING_AND_MEDIA_GUIDE.md

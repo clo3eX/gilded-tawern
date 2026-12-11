@@ -1,0 +1,30 @@
+{
+  "format_version": "1.8.0",
+  "animations": {
+    "animation.menu_board.sway": {
+      "loop": true,
+      "animation_length": 4.0,
+      "bones": {
+        "board": {
+          "rotation": {
+            "0.0": { "vector": [0, 0, -1.5] },
+            "2.0": { "vector": [0, 0, 1.5] },
+            "4.0": { "vector": [0, 0, -1.5] }
+          }
+        }
+      }
+    },
+    "animation.menu_board.place": {
+      "animation_length": 0.4,
+      "bones": {
+        "board": {
+          "rotation": {
+            "0.0": { "vector": [0, 0, 0] },
+            "0.15": { "vector": [-8, 0, 0] },
+            "0.4": { "vector": [0, 0, 0] }
+          }
+        }
+      }
+    }
+  }
+}

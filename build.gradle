@@ -1,0 +1,168 @@
+plugins {
+    id 'eclipse'
+    id 'idea'
+    id 'maven-publish'
+    id 'net.minecraftforge.gradle' version '[6.0,6.2)'
+}
+
+version = mod_version
+group = mod_group_id
+
+base {
+    archivesName = "${mod_id}-forge-${minecraft_version}"
+}
+
+java.toolchain.languageVersion = JavaLanguageVersion.of(17)
+
+minecraft {
+    mappings channel: mappings_channel, version: mappings_version
+    copyIdeResources = true
+
+    runs {
+        configureEach {
+            workingDirectory project.file('run')
+            property 'forge.logging.markers', 'REGISTRIES'
+            property 'forge.logging.console.level', 'debug'
+
+            mods {
+                "${mod_id}" {
+                    source sourceSets.main
+                }
+            }
+        }
+
+        client {
+            property 'forge.enabledGameTestNamespaces', mod_id
+        }
+
+        server {
+            property 'forge.enabledGameTestNamespaces', mod_id
+            args '--nogui'
+        }
+
+        gameTestServer {
+            property 'forge.enabledGameTestNamespaces', mod_id
+        }
+
+        data {
+            workingDirectory project.file('run-data')
+            args '--mod', mod_id, '--all', '--output', file('src/generated/resources/'), '--existing', file('src/main/resources/')
+        }
+    }
+}
+
+sourceSets.main.resources { srcDir 'src/generated/resources' }
+
+configurations {
+    chaoslibUniversal
+}
+
+repositories {
+    maven { url 'https://cursemaven.com' }
+    maven { url 'https://maven.blamejared.com/' }
+    maven { url 'https://maven.terraformersmc.com/releases/' }
+    flatDir {
+        dirs layout.projectDirectory.dir('.gradle/chaoslib')
+    }
+}
+
+def chaoslibForgeViewJar = layout.projectDirectory.file('.gradle/chaoslib/chaoslib-forge-view.jar')
+def chaoslibForgeRuntimeJar = layout.projectDirectory.file('.gradle/chaoslib/chaoslib-forge-runtime-2.0.0-beta.jar')
+
+tasks.register('extractChaosLibForgeView', Copy) {
+    from {
+        zipTree(configurations.chaoslibUniversal.singleFile).matching {
+            include 'META-INF/chaosmerge/forge-view.jar'
+        }.files
+    }
+    into layout.projectDirectory.dir('.gradle/chaoslib')
+    rename { 'chaoslib-forge-view.jar' }
+}
+
+tasks.register('assembleChaosLibForgeJar', Zip) {
+    dependsOn tasks.named('extractChaosLibForgeView')
+    duplicatesStrategy = DuplicatesStrategy.EXCLUDE
+    destinationDirectory = layout.projectDirectory.dir('.gradle/chaoslib')
+    archiveFileName = 'chaoslib-forge-runtime-2.0.0-beta.jar'
+    from {
+        zipTree(chaoslibForgeViewJar.asFile)
+    }
+    from({
+        zipTree(configurations.chaoslibUniversal.singleFile)
+    }) {
+        include 'META-INF/mods.toml'
+        include 'META-INF/accesstransformer.cfg'
+        include 'META-INF/forge/**'
+        include 'META-INF/jarjar/**'
+        include 'dev/elifian/chaoslib/forge/**'
+        include 'assets/**'
+        include 'data/**'
+    }
+}
+
+tasks.matching {
+    it.name == 'compileJava' || it.name == 'processResources' || it.name.startsWith('prepare')
+}.configureEach {
+    dependsOn tasks.named('assembleChaosLibForgeJar')
+}
+
+dependencies {
+    minecraft "net.minecraftforge:forge:${minecraft_version}-${forge_version}"
+    chaoslibUniversal 'curse.maven:chaosapi-1601428:8942659'
+    implementation fg.deobf('dev.elifian:chaoslib-forge-runtime:2.0.0-beta')
+    compileOnly fg.deobf('mezz.jei:jei-1.20.1-common-api:15.20.0.106')
+    compileOnly fg.deobf('mezz.jei:jei-1.20.1-forge-api:15.20.0.106')
+    compileOnly fg.deobf('dev.emi:emi-forge:1.1.22+1.20.1:api')
+}
+
+tasks.named('processResources', ProcessResources).configure {
+    var replaceProperties = [
+            minecraft_version      : minecraft_version,
+            minecraft_version_range: minecraft_version_range,
+            forge_version          : forge_version,
+            forge_version_range    : forge_version_range,
+            loader_version_range   : loader_version_range,
+            mod_id                 : mod_id,
+            mod_name               : mod_name,
+            mod_license            : mod_license,
+            mod_version            : mod_version,
+            mod_authors            : mod_authors,
+            mod_description        : mod_description
+    ]
+    inputs.properties replaceProperties
+
+    filesMatching(['META-INF/mods.toml', 'pack.mcmeta']) {
+        expand replaceProperties + [project: project]
+    }
+}
+
+tasks.named('jar', Jar).configure {
+    manifest {
+        attributes([
+                'Specification-Title'     : mod_id,
+                'Specification-Vendor'    : mod_authors,
+                'Specification-Version'   : '1',
+                'Implementation-Title'    : project.name,
+                'Implementation-Version'  : project.jar.archiveVersion,
+                'Implementation-Vendor'   : mod_authors
+        ])
+    }
+    finalizedBy 'reobfJar'
+}
+
+publishing {
+    publications {
+        register('mavenJava', MavenPublication) {
+            artifact jar
+        }
+    }
+    repositories {
+        maven {
+            url "file://${project.projectDir}/repo"
+        }
+    }
+}
+
+tasks.withType(JavaCompile).configureEach {
+    options.encoding = 'UTF-8'
+}

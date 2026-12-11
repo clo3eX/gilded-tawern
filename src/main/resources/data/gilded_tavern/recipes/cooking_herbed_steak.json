@@ -1,0 +1,12 @@
+{
+  "type": "gilded_tavern:stove_cooking",
+  "ingredient": {
+    "item": "gilded_tavern:sliced_beef"
+  },
+  "result": {
+    "item": "gilded_tavern:herbed_steak",
+    "count": 1
+  },
+  "cook_time": 200,
+  "burn_time": 300
+}

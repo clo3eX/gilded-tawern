@@ -1,0 +1,10 @@
+{
+  "type": "gilded_tavern:keg_brewing",
+  "ingredients": [
+    { "tag": "forge:foods/berry" },
+    { "item": "minecraft:sugar" }
+  ],
+  "result": { "item": "gilded_tavern:berry_mors", "count": 1 },
+  "brew_time": 300,
+  "servings": 4
+}

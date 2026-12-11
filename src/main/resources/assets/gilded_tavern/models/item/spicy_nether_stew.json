@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "gilded_tavern:item/spicy_nether_stew"
+  }
+}

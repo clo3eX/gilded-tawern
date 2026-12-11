@@ -1,0 +1,54 @@
+{
+  "parent": "minecraft:block/block",
+  "textures": {
+    "plaque": "gilded_tavern:block/tavern_sign_open",
+    "frame": "gilded_tavern:block/tavern_sign_frame",
+    "particle": "gilded_tavern:block/tavern_sign_open"
+  },
+  "elements": [
+    {
+      "from": [0, 14, 6],
+      "to": [16, 16, 10],
+      "faces": {
+        "up": { "texture": "#frame", "cullface": "up" },
+        "down": { "texture": "#frame" },
+        "north": { "texture": "#frame" },
+        "south": { "texture": "#frame" },
+        "east": { "texture": "#frame", "cullface": "east" },
+        "west": { "texture": "#frame", "cullface": "west" }
+      }
+    },
+    {
+      "from": [3, 12, 7],
+      "to": [4, 14, 9],
+      "faces": {
+        "north": { "texture": "#frame" },
+        "south": { "texture": "#frame" },
+        "east": { "texture": "#frame" },
+        "west": { "texture": "#frame" }
+      }
+    },
+    {
+      "from": [12, 12, 7],
+      "to": [13, 14, 9],
+      "faces": {
+        "north": { "texture": "#frame" },
+        "south": { "texture": "#frame" },
+        "east": { "texture": "#frame" },
+        "west": { "texture": "#frame" }
+      }
+    },
+    {
+      "from": [1, 2, 7],
+      "to": [15, 12, 9],
+      "faces": {
+        "up": { "texture": "#frame" },
+        "down": { "texture": "#frame" },
+        "north": { "texture": "#plaque" },
+        "south": { "texture": "#plaque" },
+        "east": { "texture": "#frame" },
+        "west": { "texture": "#frame" }
+      }
+    }
+  ]
+}

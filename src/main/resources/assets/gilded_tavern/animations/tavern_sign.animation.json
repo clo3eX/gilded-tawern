@@ -1,0 +1,23 @@
+{
+  "format_version": "1.8.0",
+  "animations": {
+    "animation.tavern_sign.sway": {
+      "loop": true,
+      "animation_length": 3.0,
+      "bones": {
+        "plaque": {
+          "rotation": {
+            "0.0": { "vector": [-2.5, 0, 0] },
+            "1.5": { "vector": [2.5, 0, 0] },
+            "3.0": { "vector": [-2.5, 0, 0] }
+          }
+        }
+      }
+    },
+    "animation.tavern_sign.closed": {
+      "loop": true,
+      "animation_length": 2.0,
+      "bones": {}
+    }
+  }
+}

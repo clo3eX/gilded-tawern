@@ -1,0 +1,7 @@
+{
+  "type": "gilded_tavern:stove_cooking",
+  "ingredient": { "item": "gilded_tavern:miners_root_mix" },
+  "result": { "item": "gilded_tavern:miners_roast", "count": 1 },
+  "cook_time": 200,
+  "burn_time": 300
+}

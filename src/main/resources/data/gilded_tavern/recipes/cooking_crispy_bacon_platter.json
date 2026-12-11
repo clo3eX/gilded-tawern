@@ -1,0 +1,12 @@
+{
+  "type": "gilded_tavern:stove_cooking",
+  "ingredient": {
+    "item": "gilded_tavern:sliced_porkchop"
+  },
+  "result": {
+    "item": "gilded_tavern:crispy_bacon_platter",
+    "count": 1
+  },
+  "cook_time": 200,
+  "burn_time": 300
+}

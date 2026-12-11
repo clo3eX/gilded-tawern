@@ -1,0 +1,12 @@
+{
+  "type": "gilded_tavern:stove_cooking",
+  "ingredient": {
+    "item": "gilded_tavern:nether_spice_mix"
+  },
+  "result": {
+    "item": "gilded_tavern:spicy_nether_stew",
+    "count": 1
+  },
+  "cook_time": 240,
+  "burn_time": 360
+}

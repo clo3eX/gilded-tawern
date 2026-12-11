@@ -1,0 +1,11 @@
+{
+  "type": "gilded_tavern:cutting",
+  "ingredient": {
+    "item": "minecraft:blaze_powder"
+  },
+  "result": {
+    "item": "gilded_tavern:nether_spice_mix",
+    "count": 1
+  },
+  "chops": 4
+}

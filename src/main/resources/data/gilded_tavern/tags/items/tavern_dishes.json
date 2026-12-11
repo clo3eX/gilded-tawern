@@ -1,0 +1,25 @@
+{
+  "replace": false,
+  "values": [
+    "gilded_tavern:roasted_potatoes",
+    "gilded_tavern:herbed_steak",
+    "gilded_tavern:crispy_bacon_platter",
+    "gilded_tavern:golden_mushroom_soup",
+    "gilded_tavern:seared_salmon_fillet",
+    "gilded_tavern:glazed_chicken_skewer",
+    "gilded_tavern:tavern_shepherds_pie",
+    "gilded_tavern:spicy_nether_stew",
+    "gilded_tavern:ender_pudding",
+    "gilded_tavern:royal_gilded_feast",
+    "gilded_tavern:blaze_seared_steak",
+    "gilded_tavern:miners_roast",
+    "gilded_tavern:golden_apple_pie",
+    "gilded_tavern:berry_mors",
+    "gilded_tavern:golden_mead",
+    "gilded_tavern:amber_ale",
+    "gilded_tavern:crimson_mulled_wine",
+    "gilded_tavern:dragon_breath_ale",
+    "gilded_tavern:berry_honey_cider",
+    "gilded_tavern:dwarven_stout"
+  ]
+}

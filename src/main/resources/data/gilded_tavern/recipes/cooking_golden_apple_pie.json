@@ -1,0 +1,7 @@
+{
+  "type": "gilded_tavern:stove_cooking",
+  "ingredient": { "item": "gilded_tavern:sliced_golden_apple" },
+  "result": { "item": "gilded_tavern:golden_apple_pie", "count": 1 },
+  "cook_time": 240,
+  "burn_time": 360
+}

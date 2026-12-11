@@ -1,0 +1,9 @@
+{
+  "parent": "minecraft:block/orientable",
+  "textures": {
+    "top": "gilded_tavern:block/stove_top",
+    "bottom": "gilded_tavern:block/stove_side",
+    "side": "gilded_tavern:block/stove_side",
+    "front": "gilded_tavern:block/stove_front_lit"
+  }
+}

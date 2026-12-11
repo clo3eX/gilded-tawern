@@ -1,0 +1,11 @@
+{
+  "type": "gilded_tavern:keg_brewing",
+  "ingredients": [
+    { "tag": "forge:crops/wheat" },
+    { "tag": "forge:mushrooms" },
+    { "item": "minecraft:cocoa_beans" }
+  ],
+  "result": { "item": "gilded_tavern:dwarven_stout", "count": 1 },
+  "brew_time": 400,
+  "servings": 4
+}

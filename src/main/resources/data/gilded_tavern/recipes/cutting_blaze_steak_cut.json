@@ -1,0 +1,6 @@
+{
+  "type": "gilded_tavern:cutting",
+  "ingredient": { "item": "minecraft:blaze_rod" },
+  "result": { "item": "gilded_tavern:blaze_steak_cut", "count": 1 },
+  "chops": 4
+}

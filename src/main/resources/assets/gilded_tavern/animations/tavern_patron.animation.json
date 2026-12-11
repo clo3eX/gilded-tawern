@@ -1,0 +1,55 @@
+{
+  "format_version": "1.8.0",
+  "animations": {
+    "animation.tavern_patron.idle": {
+      "loop": true,
+      "animation_length": 2.4,
+      "bones": {
+        "head": { "rotation": { "0.0": { "vector": [0, -3, 0] }, "1.2": { "vector": [0, 3, 0] }, "2.4": { "vector": [0, -3, 0] } } }
+      }
+    },
+    "animation.tavern_patron.walk": {
+      "loop": true,
+      "animation_length": 0.8,
+      "bones": {
+        "left_leg": { "rotation": { "0.0": { "vector": [28, 0, 0] }, "0.4": { "vector": [-28, 0, 0] }, "0.8": { "vector": [28, 0, 0] } } },
+        "right_leg": { "rotation": { "0.0": { "vector": [-28, 0, 0] }, "0.4": { "vector": [28, 0, 0] }, "0.8": { "vector": [-28, 0, 0] } } },
+        "left_arm": { "rotation": { "0.0": { "vector": [-22, 0, 0] }, "0.4": { "vector": [22, 0, 0] }, "0.8": { "vector": [-22, 0, 0] } } },
+        "right_arm": { "rotation": { "0.0": { "vector": [22, 0, 0] }, "0.4": { "vector": [-22, 0, 0] }, "0.8": { "vector": [22, 0, 0] } } }
+      }
+    },
+    "animation.tavern_patron.sit_wait": {
+      "loop": true,
+      "animation_length": 2.0,
+      "bones": {
+        "head": { "rotation": { "0.0": { "vector": [2, -6, 0] }, "1.0": { "vector": [-2, 6, 0] }, "2.0": { "vector": [2, -6, 0] } } },
+        "right_arm": { "rotation": { "0.0": { "vector": [-25, 0, 0] }, "1.0": { "vector": [-18, 0, 0] }, "2.0": { "vector": [-25, 0, 0] } } }
+      }
+    },
+    "animation.tavern_patron.eat": {
+      "loop": true,
+      "animation_length": 0.5,
+      "bones": {
+        "right_arm": { "rotation": { "0.0": { "vector": [-75, -15, 0] }, "0.25": { "vector": [-55, -10, 0] }, "0.5": { "vector": [-75, -15, 0] } } },
+        "head": { "rotation": { "0.0": { "vector": [8, 0, 0] }, "0.25": { "vector": [-2, 0, 0] }, "0.5": { "vector": [8, 0, 0] } } }
+      }
+    },
+    "animation.tavern_patron.cheer": {
+      "loop": true,
+      "animation_length": 0.6,
+      "bones": {
+        "left_arm": { "rotation": { "0.0": { "vector": [-140, 0, -10] }, "0.3": { "vector": [-120, 0, -10] }, "0.6": { "vector": [-140, 0, -10] } } },
+        "right_arm": { "rotation": { "0.0": { "vector": [-140, 0, 10] }, "0.3": { "vector": [-120, 0, 10] }, "0.6": { "vector": [-140, 0, 10] } } }
+      }
+    },
+    "animation.tavern_patron.angry": {
+      "loop": true,
+      "animation_length": 0.5,
+      "bones": {
+        "head": { "rotation": { "0.0": { "vector": [0, -14, 0] }, "0.25": { "vector": [0, 14, 0] }, "0.5": { "vector": [0, -14, 0] } } },
+        "left_arm": { "rotation": { "0.0": { "vector": [-30, 0, -12] } } },
+        "right_arm": { "rotation": { "0.0": { "vector": [-30, 0, 12] } } }
+      }
+    }
+  }
+}

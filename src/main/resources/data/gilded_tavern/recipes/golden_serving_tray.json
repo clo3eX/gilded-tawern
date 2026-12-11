@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    " G ",
+    "GTG",
+    " G "
+  ],
+  "key": {
+    "G": { "item": "minecraft:gold_ingot" },
+    "T": { "item": "gilded_tavern:serving_tray" }
+  },
+  "result": { "item": "gilded_tavern:golden_serving_tray", "count": 1 }
+}

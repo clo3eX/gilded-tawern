@@ -1,0 +1,12 @@
+{
+  "variants": {
+    "facing=north,open=false": { "model": "gilded_tavern:block/tavern_sign_closed" },
+    "facing=east,open=false": { "model": "gilded_tavern:block/tavern_sign_closed", "y": 90 },
+    "facing=south,open=false": { "model": "gilded_tavern:block/tavern_sign_closed", "y": 180 },
+    "facing=west,open=false": { "model": "gilded_tavern:block/tavern_sign_closed", "y": 270 },
+    "facing=north,open=true": { "model": "gilded_tavern:block/tavern_sign_open" },
+    "facing=east,open=true": { "model": "gilded_tavern:block/tavern_sign_open", "y": 90 },
+    "facing=south,open=true": { "model": "gilded_tavern:block/tavern_sign_open", "y": 180 },
+    "facing=west,open=true": { "model": "gilded_tavern:block/tavern_sign_open", "y": 270 }
+  }
+}

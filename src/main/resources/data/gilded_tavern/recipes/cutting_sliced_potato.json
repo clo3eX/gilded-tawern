@@ -1,0 +1,6 @@
+{
+  "type": "gilded_tavern:cutting",
+  "ingredient": { "tag": "forge:crops/potato" },
+  "result": { "item": "gilded_tavern:sliced_potato", "count": 1 },
+  "chops": 4
+}
